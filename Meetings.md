@@ -7,7 +7,7 @@
 * some diagrams
 * opend issues
 
-## Meeting 02
+## Meeting 02 (19.10.21)
 
 ### Standup
 
