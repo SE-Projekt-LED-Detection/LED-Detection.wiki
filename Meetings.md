@@ -21,6 +21,11 @@
 
 provider is seperate for testing, rewriting
 
+### Conditions:
+* camera stream hd ready
+* maybe good lighting conditions with an extern led
+
+
 ### Configs:
 
 * decided on json (xml not completly out yet) format -> not incscape (overhead)
