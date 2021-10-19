@@ -11,7 +11,7 @@
 
 ### Standup
 
-* requirements
+* finalise requirements
 * feature detection -> prototypes
 * opened more issues
 
