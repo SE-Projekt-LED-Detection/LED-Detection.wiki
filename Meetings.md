@@ -40,3 +40,17 @@ Could serve in terminal/log files
 * Pep 8 style 
 * docu -> sphinx basic
 
+## Meeting 03
+
+### Standup
+
+ - orb algorthim did not work -> scaled/3d boards do not work
+ - feature detection for outlining the board (rectangle)
+ - trying to move, rotate and scale the picture to map the leds from the confing to the picture
+ - if cornors are put in manualy it works
+ - began writing a config editor within a incscape plugin 
+
+### For next week
+
+ - working on detecting the board without user input
+ - extracting LEDs from pares picture
