@@ -55,7 +55,7 @@ Could serve in terminal/log files
  - working on detecting the board without user input
  - extracting LEDs from pares picture
 
-## Meeting 04 (2.11.2021)
+## Meeting 04 (2.11.21)
 
 ### Standup
 
