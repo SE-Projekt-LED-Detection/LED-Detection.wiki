@@ -54,3 +54,16 @@ Could serve in terminal/log files
 
  - working on detecting the board without user input
  - extracting LEDs from pares picture
+
+## Meeting 04
+
+### Standup
+
+ - user input on screen to detect corners
+ - rotate/scale image to config
+ - inkscape plugin
+
+### For next week
+
+ - make the rotate/scale algorithm more efficient by maping the config to the input insted of the input to the config
+ - LED blinking detection/color
