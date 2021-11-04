@@ -40,7 +40,7 @@ Could serve in terminal/log files
 * Pep 8 style 
 * docu -> sphinx basic
 
-## Meeting 03
+## Meeting 03 (26.10.21)
 
 ### Standup
 
@@ -55,7 +55,7 @@ Could serve in terminal/log files
  - working on detecting the board without user input
  - extracting LEDs from pares picture
 
-## Meeting 04
+## Meeting 04 (2.11.2021)
 
 ### Standup
 
