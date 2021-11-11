@@ -67,3 +67,16 @@ Could serve in terminal/log files
 
  - make the rotate/scale algorithm more efficient by maping the config to the input insted of the input to the config
  - LED blinking detection/color
+
+## Meeting 05 (9.11.21)
+
+### Standup
+
+- better performance calculating the LED positions form the config to the camara feed
+- getting an overview on neuronal nets
+
+### For next week
+
+- more on neuronal nets
+- optimising exsiting code
+
