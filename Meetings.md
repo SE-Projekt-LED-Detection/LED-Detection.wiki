@@ -1,3 +1,5 @@
+# Meetings
+
 ## Meeting 01
 
 ### Standup
@@ -72,11 +74,26 @@ Could serve in terminal/log files
 
 ### Standup
 
-- better performance calculating the LED positions form the config to the camara feed
+- better performance -> calculating the LED positions form the config to the camara feed
 - getting an overview on neuronal nets
 
 ### For next week
 
 - more on neuronal nets
 - optimising exsiting code
+
+
+## Metting 06 (16.11.21)
+
+### Standup
+
+- found a working board detection with knn (k nearest naighbour)
+- integration in current progress to extract LEDs
+- trained neuronal nets to detect the position off the board, has some problems with detecting the corners
+- some labgrid research on how to add a driver/ setup
+
+### For next week
+
+- detect LEDs as single Point to not get some wierd rectangeles
+- labgrid integration research
 
