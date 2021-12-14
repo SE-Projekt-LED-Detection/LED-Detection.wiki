@@ -1,5 +1,7 @@
 # Meetings
 
+###### tags: `labgrid`
+
 ## Meeting 01
 
 ### Standup
@@ -97,3 +99,37 @@ Could serve in terminal/log files
 - detect LEDs as single Point to not get some wierd rectangeles
 - labgrid integration research
 
+## Meeting 07 (23.11.21)
+
+### Standup
+
+- document camara research 
+- vidio stream is too dark in open cv
+- labgrid run test + setup
+- writing doucmentation with Sphinx
+
+## Meeting 08 (30.11.21)
+
+### Standup
+
+ - fixed vidio stream
+ - build a functional config editor to detect boards
+ - writing doucmentation with Sphinx
+ - labrid installation
+ - color detection in LED, some colors are missidentified like 
+
+## Meeting 09 (07.12.21)
+
+### Standup
+
+ - CI/CD -> clone repo to server for better testing with labgrid
+ - doucmentation
+ - Board Description generator
+
+## Meeting 10 (14.12.21)
+
+### Standup
+
+- refactored Board Description generator
+- documenation
+- setup a functional labgrid
