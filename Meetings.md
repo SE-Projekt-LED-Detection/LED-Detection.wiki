@@ -133,3 +133,27 @@ Could serve in terminal/log files
 - refactored Board Description generator
 - documenation
 - setup a functional labgrid
+
+## Meeting 11 (21.12.21)
+
+### Standup
+
+- BDG (Board Description generator) refactor
+- Tests
+- Labgrid proof of concept with echo server
+
+## Meeting 12 (4.1.22)
+
+### Standup
+
+- Labgrid resource, driver research with mosquito mqtt broker
+- BDG refectoring
+
+## Meeting 13 (11.1.22)
+
+## Standup
+
+- Labgrid integration with own resource & driver
+- Labrid testing with local mosquito mqtt broker
+- BDG refectoring
+- Documentation
