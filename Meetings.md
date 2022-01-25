@@ -151,9 +151,33 @@ Could serve in terminal/log files
 
 ## Meeting 13 (11.1.22)
 
-## Standup
+### Standup
 
 - Labgrid integration with own resource & driver
 - Labrid testing with local mosquito mqtt broker
 - BDG refectoring
 - Documentation
+- LED color detection research
+
+### For next week
+
+- video
+- architecture how to combine BDG and prototype algorithms
+
+## Meeting 14 (18.1.22)
+
+### Standup
+
+- BSP Architecture
+- Driver/Command parse research
+- video of project status (uni req)
+- LED color detection research
+
+## Meeting 15 (25.1.22)
+
+### Standup
+
+- persentation finished
+- BDG integration
+- setup MQTT broker + labgrid debuging
+- LED color detection research
