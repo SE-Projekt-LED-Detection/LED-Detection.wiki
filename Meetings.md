@@ -181,3 +181,17 @@ Could serve in terminal/log files
 - BDG integration
 - setup MQTT broker + labgrid debuging
 - LED color detection research
+
+## Meeting 16
+
+### Standup
+
+- doucmentation
+- board detection not working with only half of the board visible
+
+## Meeting 16 (8.2.22)
+
+### Standup
+
+- labgrid debugger
+- labgrid own driver, based of the mle labgrid fork
