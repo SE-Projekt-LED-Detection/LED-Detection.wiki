@@ -182,16 +182,50 @@ Could serve in terminal/log files
 - setup MQTT broker + labgrid debuging
 - LED color detection research
 
-## Meeting 16
+## Meeting 16 (1.2.22)
 
 ### Standup
 
 - doucmentation
 - board detection not working with only half of the board visible
 
-## Meeting 16 (8.2.22)
+## Meeting 17 (8.2.22)
 
 ### Standup
 
 - labgrid debugger
 - labgrid own driver, based of the mle labgrid fork
+
+## Meeting 18 (15.2.22)
+
+### Standup
+
+- documentation
+- freacquency fix
+
+## Meeting 19 (1.3.22)
+
+### Standup
+
+- refactor imports
+- mark leds in image
+
+## Meeting 20 (8.3.22)
+
+### Standup
+
+### Standup
+
+- debug trace through labgrid
+- testing board in diffrent conditions
+
+## Meeting 21 (15.3.22)
+
+### Standup
+
+- Added a mqtt driver to labgrid
+- Added a led driver to labgrid
+
+## Meeting 22 (22.3.22)
+
+- Added a setup documentation for new labgrid client
