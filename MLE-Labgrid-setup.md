@@ -65,8 +65,23 @@ While `zcu102` is the board identifier in this case.
 
 **Client**: acquire the place with a mqtt resource and type 
 ```
-Labgrid-client -p <place> led -a
+Labgrid-client -p <place> led
 ```
+to subscribe to all topics this place provides.
+
+Select topics by typing 
+
+```
+Labgrid-client -p <place> led topic1/subtopic topic2
+```
+
+while you give the route to the topic, if you want to subscribe to all subtopics of a topic type
+
+```
+Labgrid-client -p <place> led topic/#
+```
+
+the `/#` is a whitecard for all subtopics.
 
 ## Documentation
 
@@ -279,3 +294,48 @@ Calling the driver:
                     break    
 ```
 
+#### LED
+
+Commandline Args
+
+```python
+    subparser = subparsers.add_parser('led',
+                                     aliases=('leddet'),
+                                     help="get the current LED statues of a place's boards")
+    subparser.add_argument('-t', '--time', type=float, default=float(-1),
+                          help='wait time in seconds for msgs to arrive, -1 for infinit wait')
+    subparser.add_argument('topics', help="optional topic to subscribe, blank for all", nargs='+')
+    subparser.set_defaults(func=ClientSession.led)
+```
+
+Calling/initialising the driver:
+
+```python
+    async def led(self): 
+        place = self.get_acquired_place()
+        topics = self.args.topics
+        target = self._get_target(place)
+        time = self.args.time
+        
+        from ..driver.mqtt import LEDBoardTopicDriver
+        try:
+            drv = target.get_driver(LEDBoardTopicDriver)
+        except NoDriverFoundError:
+            drv = LEDBoardTopicDriver(target, name=None)
+        if(not topics):
+            drv.subscribed_topics.append("")
+        else:
+            drv.subscribed_topics = topics
+        target.activate(drv)
+        
+        if(time < 0):
+            while True:
+                await asyncio.sleep(1.0)
+        else:
+            from ..util import Timeout
+            timeout = Timeout(time)
+            while True:
+                await asyncio.sleep(1.0)
+                if timeout.expired:
+                    break
+```
