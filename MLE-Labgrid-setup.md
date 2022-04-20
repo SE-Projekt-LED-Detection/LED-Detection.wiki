@@ -231,24 +231,24 @@ class LEDBoardTopicDriver(Driver):
         self._client = mqtt.Client()
         
     def on_activate(self):
-        print(f"<driver> mqtt driver active")
         self._client.on_message = self._on_message
         self._client.on_connect = self._on_connect
         self._client.connect(self.board.host)
         self._client.loop_start()
         
     def _on_connect(self, client, userdata, flags, rc):
+        print(f"<mqtt-driver> mqtt client connected")
         for i in self.subscribed_topics:
-            if(i != ""):
+            # i.removePrefix("/") # not supported in the current python version
+            if i != "all":
                 self._client.subscribe(self.board.board_topic + "/" + i)
-                print("subscribe to " + self.board.board_topic + "/" + i)
+                print("<mqtt-driver> subscribe to " + self.board.board_topic + "/" + i)
             else:
-                self._client.subscribe(self.board.board_topic + "/#")
-                print("subscribe to " + self.board.board_topic)
-        print(f"<driver> mqtt client connected")
+                self._client.subscribe(self.board.board_topic)
+                print("<mqtt-driver> subscribe to " + self.board.board_topic)
 
     def _on_message(self, client, userdata, msg):
-        print(f"<driver> topic: {msg.topic} payload: {msg.payload}")
+        print(f"<mqtt-driver> topic: {msg.topic} payload: {msg.payload}")
         self.payload = msg.payload
 
 ```
@@ -326,13 +326,11 @@ Calling/initialising the driver:
             drv = target.get_driver(LEDBoardTopicDriver)
         except NoDriverFoundError:
             drv = LEDBoardTopicDriver(target, name=None)
-        if(not topics):
-            drv.subscribed_topics.append("")
-        else:
-            drv.subscribed_topics = topics
+        
+        drv.subscribed_topics = topics
         target.activate(drv)
         
-        if(time < 0):
+        if time < 0:
             while True:
                 await asyncio.sleep(1.0)
         else:
