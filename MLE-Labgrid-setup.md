@@ -65,7 +65,11 @@ While `zcu102` is the board identifier in this case.
 
 **Client**: acquire the place with a mqtt resource and type 
 ```
-Labgrid-client -p <place> led
+Labgrid-client -p <place> led all
+```
+or
+```
+Labgrid-client -p <place> led #
 ```
 to subscribe to all topics this place provides.
 
